@@ -1,0 +1,106 @@
+C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module counter_temp
+
+Top level modules:
+	counter_temp
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_sram
+
+Top level modules:
+	tb_sram
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module sram_bias_sim
+
+Top level modules:
+	sram_bias_sim
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module sram_weight_sim
+
+Top level modules:
+	sram_weight_sim
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module sram
+
+Top level modules:
+	sram
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_test_top
+
+Top level modules:
+	tb_test_top
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_mult_add
+
+Top level modules:
+	tb_mult_add
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module sram_picture_sim
+
+Top level modules:
+	sram_picture_sim
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_pe_v10
+
+Top level modules:
+	tb_pe_v10
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module counter
+
+Top level modules:
+	counter
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_counter_temp
+
+Top level modules:
+	tb_counter_temp
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module test_top
+
+Top level modules:
+	test_top
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module mult_add
+
+Top level modules:
+	mult_add
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module pe_v10
+
+Top level modules:
+	pe_v10
+
+} {} {}} C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v {1 {vlog -work work -vopt -stats=none C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module tb_counter
+
+Top level modules:
+	tb_counter
+
+} {} {}}

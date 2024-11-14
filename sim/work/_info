@@ -1,0 +1,344 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/0_su54_file/my_projects/AI_Engine/sim
+T_opt
+!s110 1724308101
+VC]__`O=SJHlEHnQ1J8M=m1
+04 11 4 work tb_test_top fast 0
+=1-7c4d8fb78f2a-66c6da85-53-44f0
+Z1 o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+Z3 OL;O;10.6d;65
+R0
+T_opt1
+!s110 1724308519
+VLY7=kkXPjV4_R8CD0VGcI1
+04 7 4 work tb_sram fast 0
+=1-7c4d8fb78f2a-66c6dc27-71-c64
+R1
+R2
+n@_opt1
+R3
+vcounter
+Z4 !s110 1724308515
+!i10b 1
+!s100 k2AZ:Z>Em4iR?Z3FABTd;0
+ILne@dJdPal5II^bW3KPAH0
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 dC:/0_su54_file/my_projects/hand_CNN/V10/sim
+w1722320636
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v
+L0 2
+Z7 OL;L;10.6d;65
+r1
+!s85 0
+31
+Z8 !s108 1724308515.000000
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter.v|
+!i113 0
+Z9 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vcounter_temp
+R4
+!i10b 1
+!s100 1BU<j`FI3OFMS8@C0R[J92
+I<;TZ24[]AGi7Ue:fGY`2=2
+R5
+R6
+w1724293966
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v
+L0 4
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/counter_temp.v|
+!i113 0
+R9
+R2
+vmult_add
+R4
+!i10b 1
+!s100 bmG:_nJ?En:R5i1nNWV5?1
+IGWNhWjzHhjS9BbB0Cglgg0
+R5
+R6
+w1721973221
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/mult_add.v|
+!i113 0
+R9
+R2
+vpe_v10
+R4
+!i10b 1
+!s100 W1[g;B`8YUMkfaK[_aeCC0
+I_2WibSn_CM8_7zoMeFi3g2
+R5
+R6
+w1724294142
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/pe_v10.v|
+!i113 0
+R9
+R2
+vsram
+R4
+!i10b 1
+!s100 F4Y82ZZQi5RFFb>;NZ]oZ0
+IS0O8CTJWNA1Z=<5K_CL[92
+R5
+R6
+w1724308502
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v
+L0 2
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram.v|
+!i113 0
+R9
+R2
+vsram_bias_sim
+R4
+!i10b 1
+!s100 Cd]a:n>kAWo:YzhK[f]oJ3
+I[KzY?@9TGbZVeGo9@dEnh2
+R5
+R6
+w1724288992
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_bias_sim.v|
+!i113 0
+R9
+R2
+vsram_picture_sim
+R4
+!i10b 1
+!s100 VUYe8OYEhfB7X@?]F0Rb02
+ICXQAV]3m@^dXz0A3Z;oCO1
+R5
+R6
+w1724308087
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_picture_sim.v|
+!i113 0
+R9
+R2
+vsram_weight_sim
+R4
+!i10b 1
+!s100 ddkkJNMn@7I^d:0f>9_7<0
+Il<;zZmg90a8_JoQ?lb]`Q2
+R5
+R6
+w1724237661
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/sram_weight_sim.v|
+!i113 0
+R9
+R2
+vtb_counter
+R4
+!i10b 1
+!s100 2B3HSR5>4Q5]`cIoQGR]M3
+IG]JG?2^YS^;o]lH[Z?VOo3
+R5
+R6
+w1722309713
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter.v|
+!i113 0
+R9
+R2
+vtb_counter_temp
+R4
+!i10b 1
+!s100 Y[mdEOjlVb@Wk`F>?Hn6k3
+I@4D9W;ObI][GJ?LO06]kC1
+R5
+R6
+w1722333409
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_counter_temp.v|
+!i113 0
+R9
+R2
+vtb_mult_add
+R4
+!i10b 1
+!s100 m8Tih40OleZ6_6Xmj;bSA1
+IH@W[?>IO>^LgA<R`97F=91
+R5
+R6
+w1721964022
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_mult_add.v|
+!i113 0
+R9
+R2
+vtb_pe_v10
+R4
+!i10b 1
+!s100 9XGHE4XCbM[in@ShB>?`o2
+IloEgzK9IOFMLcRdMBSY^Z3
+R5
+R6
+w1724294898
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v
+L0 4
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_pe_v10.v|
+!i113 0
+R9
+R2
+vtb_sram
+R4
+!i10b 1
+!s100 ;@c18dGb]B`ITUJ5iD1Qe1
+I<nRzbMZj=kbelGMbPKo2E1
+R5
+R6
+w1719503935
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_sram.v|
+!i113 0
+R9
+R2
+vtb_test_top
+R4
+!i10b 1
+!s100 5hEDdDQ[XJ`66bm=[edhj1
+IWMb^bEUW`;Qb4_Pf6gAcQ2
+R5
+R6
+w1724306936
+8C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/bench/tb_test_top.v|
+!i113 0
+R9
+R2
+vtest_top
+R4
+!i10b 1
+!s100 :5fdi8>N>bUN;YKih54eL3
+ILkT2No_19WdedfSGZ@[ZE2
+R5
+R6
+w1724306883
+8C:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v
+FC:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v
+L0 2
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/0_su54_file/my_projects/hand_CNN/V10/rtl/test_top.v|
+!i113 0
+R9
+R2
