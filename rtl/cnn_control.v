@@ -50,9 +50,6 @@ module cnn_control(
     localparam SECOND_PREPAER = 4'b0100;
     localparam SECOND_CALCULATE = 4'b0101;
     localparam SECOND_FINISH = 4'b0110;
-    localparam THIRD_PREPAER = 4'b0111;
-    localparam THIRD_CALCULATE = 4'b1000;
-    localparam THIRD_FINISH = 4'b1001;
 
 
     reg                      counter_en;
@@ -157,25 +154,6 @@ module cnn_control(
                 end
                 SECOND_FINISH:
                 begin
-                    state <= THIRD_PREPAER;
-                end
-                THIRD_PREPAER:
-                begin
-                    state <= THIRD_CALCULATE;
-                end
-                THIRD_CALCULATE:
-                begin
-                    if (counter_finish_1st)
-                    begin
-                        state <= THIRD_FINISH;
-                    end
-                    else
-                    begin
-                        state <= THIRD_CALCULATE;
-                    end
-                end
-                THIRD_FINISH:
-                begin
                     state <= IDLE;
                 end
                 default:
@@ -197,7 +175,7 @@ module cnn_control(
         else
         begin
             case (state)
-                THIRD_FINISH:
+                SECOND_FINISH:
                 begin
                     finish <= 1;
                 end
@@ -221,12 +199,12 @@ module cnn_control(
             FIRST_PREPAER:
             begin
                 counter_en         = 1;
-                counter_height_set = 13;
+                counter_height_set = 1;
             end
             FIRST_CALCULATE:
             begin
                 counter_en         = 1;
-                counter_height_set = 13;
+                counter_height_set = 1;
             end
             FIRST_FINISH:
             begin
@@ -236,29 +214,14 @@ module cnn_control(
             SECOND_PREPAER:
             begin
                 counter_en         = 1;
-                counter_height_set = 64;
+                counter_height_set = 16;
             end
             SECOND_CALCULATE:
             begin
                 counter_en         = 1;
-                counter_height_set = 64;
+                counter_height_set = 16;
             end
             SECOND_FINISH:
-            begin
-                counter_en         = 0;
-                counter_height_set = 0;
-            end
-            THIRD_PREPAER:
-            begin
-                counter_en         = 1;
-                counter_height_set = 64;
-            end
-            THIRD_CALCULATE:
-            begin
-                counter_en         = 1;
-                counter_height_set = 64;
-            end
-            THIRD_FINISH:
             begin
                 counter_en         = 0;
                 counter_height_set = 0;
@@ -324,25 +287,6 @@ module cnn_control(
                 begin
                     pe_array_sel <= pe_array_sel;  //这个状态是什么不重要
                 end
-                THIRD_PREPAER:
-                begin
-                    pe_array_sel <= 1;
-                end
-                THIRD_CALCULATE:
-                begin
-                    if (length_period_finish_1st)
-                    begin
-                        pe_array_sel <= 1;
-                    end
-                    else
-                    begin
-                        pe_array_sel <= 0;
-                    end
-                end
-                THIRD_FINISH:
-                begin
-                    pe_array_sel <= pe_array_sel;  //这个状态是什么不重要
-                end
                 default:
                 begin
                     pe_array_sel <= 0;
@@ -379,29 +323,14 @@ module cnn_control(
             SECOND_PREPAER:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 3 * 13 + weight_addr_offset;
+                sram_weight_rdaddr = 25 + weight_addr_offset;
             end
             SECOND_CALCULATE:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 3 * 13 + weight_addr_offset;
+                sram_weight_rdaddr = 25 + weight_addr_offset;
             end
             SECOND_FINISH:
-            begin
-                sram_weight_rd     = 0;
-                sram_weight_rdaddr = 0;
-            end
-            THIRD_PREPAER:
-            begin
-                sram_weight_rd     = 1;
-                sram_weight_rdaddr = 3 * 13 + 3 * 64 + weight_addr_offset;
-            end
-            THIRD_CALCULATE:
-            begin
-                sram_weight_rd     = 1;
-                sram_weight_rdaddr = 3 * 13 + 3 * 64 + weight_addr_offset;
-            end
-            THIRD_FINISH:
             begin
                 sram_weight_rd     = 0;
                 sram_weight_rdaddr = 0;
@@ -425,12 +354,12 @@ module cnn_control(
             FIRST_PREPAER:
             begin
                 sram_din_rd     = 1;
-                sram_din_rdaddr = picture_addr_offset[8:0];
+                sram_din_rdaddr = picture_addr_offset;
             end
             FIRST_CALCULATE:
             begin
                 sram_din_rd     = 1;
-                sram_din_rdaddr = picture_addr_offset[8:0];
+                sram_din_rdaddr = picture_addr_offset;
             end
             FIRST_FINISH:
             begin
@@ -448,21 +377,6 @@ module cnn_control(
                 sram_din_rdaddr = 0;
             end
             SECOND_FINISH:
-            begin
-                sram_din_rd     = 0;
-                sram_din_rdaddr = 0;
-            end
-            THIRD_PREPAER:
-            begin
-                sram_din_rd     = 0;
-                sram_din_rdaddr = 0;
-            end
-            THIRD_CALCULATE:
-            begin
-                sram_din_rd     = 0;
-                sram_din_rdaddr = 0;
-            end
-            THIRD_FINISH:
             begin
                 sram_din_rd     = 0;
                 sram_din_rdaddr = 0;
@@ -523,28 +437,6 @@ module cnn_control(
                 end
             end
             SECOND_FINISH:
-            begin
-                sram_bias_rd     = 0;
-                sram_bias_rdaddr = 0;
-            end
-            THIRD_PREPAER:
-            begin
-                sram_bias_rd     = 1;
-                sram_bias_rdaddr = 2;
-            end
-            THIRD_CALCULATE:
-            begin
-                sram_bias_rdaddr = 2;
-                if (length_period_finish_1st)
-                begin
-                    sram_bias_rd = 1;
-                end
-                else
-                begin
-                    sram_bias_rd = 0;
-                end
-            end
-            THIRD_FINISH:
             begin
                 sram_bias_rd     = 0;
                 sram_bias_rdaddr = 0;
@@ -620,21 +512,6 @@ module cnn_control(
                     sram_cnn1_wraddr <= 0;
                     sram_cnn1_wr     <= 0;
                 end
-                THIRD_PREPAER:
-                begin
-                    sram_cnn1_wraddr <= 0;
-                    sram_cnn1_wr     <= 0;
-                end
-                THIRD_CALCULATE:
-                begin
-                    sram_cnn1_wraddr <= 0;
-                    sram_cnn1_wr     <= 0;
-                end
-                THIRD_FINISH:
-                begin
-                    sram_cnn1_wraddr <= 0;
-                    sram_cnn1_wr     <= 0;
-                end
                 default:
                 begin
                     sram_cnn1_wraddr <= 0;
@@ -674,18 +551,6 @@ module cnn_control(
                 cnn_mux21_sel = 1;
             end
             SECOND_FINISH:
-            begin
-                cnn_mux21_sel = 1;
-            end
-            THIRD_PREPAER:
-            begin
-                cnn_mux21_sel = 1;
-            end
-            THIRD_CALCULATE:
-            begin
-                cnn_mux21_sel = 1;
-            end
-            THIRD_FINISH:
             begin
                 cnn_mux21_sel = 1;
             end
@@ -731,21 +596,6 @@ module cnn_control(
                 sram_cnn1_rdaddr = picture_addr_offset;
             end
             SECOND_FINISH:
-            begin
-                sram_cnn1_rd     = 0;
-                sram_cnn1_rdaddr = 0;
-            end
-            THIRD_PREPAER:
-            begin
-                sram_cnn1_rd     = 1;
-                sram_cnn1_rdaddr = picture_addr_offset;
-            end
-            THIRD_CALCULATE:
-            begin
-                sram_cnn1_rd     = 1;
-                sram_cnn1_rdaddr = picture_addr_offset;
-            end
-            THIRD_FINISH:
             begin
                 sram_cnn1_rd     = 0;
                 sram_cnn1_rdaddr = 0;
@@ -816,35 +666,6 @@ module cnn_control(
                 SECOND_FINISH:
                 begin
                     sram_cnn2_wraddr <= 1;
-                    sram_cnn2_wr     <= 0;
-                end
-                THIRD_PREPAER:
-                begin
-                    sram_cnn2_wraddr <= 1;
-                    sram_cnn2_wr     <= 0;
-                end
-                THIRD_CALCULATE:
-                begin
-                    if (length_period_finish_1st)
-                    begin
-                        sram_cnn2_wr <= 1;
-                    end
-                    else
-                    begin
-                        sram_cnn2_wr <= 0;
-                    end
-                    if (sram_cnn2_wr == 1)
-                    begin
-                        sram_cnn2_wraddr <= sram_cnn2_wraddr + 2;
-                    end
-                    else
-                    begin
-                        sram_cnn2_wraddr <= sram_cnn2_wraddr;
-                    end
-                end
-                THIRD_FINISH:
-                begin
-                    sram_cnn2_wraddr <= 0;
                     sram_cnn2_wr     <= 0;
                 end
                 default:

@@ -16,7 +16,7 @@ module cnn_counter (
     input wire en;
     input wire [4:0] picture_height;
     input wire [4:0] target_length_width;
-    output reg [$clog2(3*3*16)-1:0] weight_addr_offset;
+    output reg [$clog2(5*5*16)-1:0] weight_addr_offset;
     output reg [$clog2(12*12*16)-1:0] picture_addr_offset;
     output reg period_finish;  //单个周期完成标志//准备写的信号
     output reg finish;

@@ -12,10 +12,10 @@ module tb_cnn_counter;
     reg                         rst_n = 0;
     reg                         en = 0;
     reg  [                 4:0] picture_height = 0;
-    reg  [                 4:0] target_length_width = 4;
+    reg  [                 4:0] target_length_width = 12;
 
     // cnn_counter Outputs
-    wire [  $clog2(3*3*16)-1:0] weight_addr_offset;
+    wire [  $clog2(5*5*16)-1:0] weight_addr_offset;
     wire [$clog2(12*12*16)-1:0] picture_addr_offset;
     wire                        period_finish;
     wire                        finish;
@@ -39,7 +39,7 @@ module tb_cnn_counter;
                     .picture_height     (picture_height[4:0]),
                     .target_length_width(target_length_width[4:0]),
 
-                    .weight_addr_offset (weight_addr_offset[$clog2(3*3*16)-1:0]),
+                    .weight_addr_offset (weight_addr_offset[$clog2(5*5*16)-1:0]),
                     .picture_addr_offset(picture_addr_offset[$clog2(12*12*16)-1:0]),
                     .period_finish      (period_finish),
                     .finish             (finish)
@@ -47,13 +47,26 @@ module tb_cnn_counter;
 
     initial
     begin
+        // rst_n = 1;
+        // #(3 * PERIOD);
+        // rst_n = 0;
+        // #(2 * PERIOD);
+        // rst_n = 1;
+        // #(3 * PERIOD);
+        // target_length_width = 12;
+        // picture_height = 1;
+        // #(1 * PERIOD);
+        // en = 1;
+        // #(25 * 24 * PERIOD);
+
         rst_n = 1;
         #(3 * PERIOD);
         rst_n = 0;
         #(2 * PERIOD);
         rst_n = 1;
         #(3 * PERIOD);
-        picture_height = 1;
+        target_length_width = 4;
+        picture_height = 16;
         #(1 * PERIOD);
         en = 1;
         #(25 * 24 * PERIOD);
