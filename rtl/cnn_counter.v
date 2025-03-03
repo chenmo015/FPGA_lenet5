@@ -223,7 +223,7 @@ module cnn_counter (
     //结束标志
     always @(*)
     begin
-        if (width_cnt == target_length_width - 1 && height_cnt == picture_height - 1 && pool_cnt == 3 && base_cnt == 24)
+        if (length_cnt == target_length_width - 1 && width_cnt == target_length_width - 1 && height_cnt == picture_height - 1 && pool_cnt == 3 && base_cnt == 24)
         begin
             finish=1;
         end
