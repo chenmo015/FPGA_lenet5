@@ -11,13 +11,13 @@ module sram_weight (
     input wire clk;  //!主时钟
     input wire rst_n;  //!复位
     input wire wr_en;
-    input wire [8 : 0] wr_addr;
+    input wire [13 : 0] wr_addr;
     input wire [15 : 0] din;
     input wire rd_en;
-    input wire [4 : 0] rd_addr;
+    input wire [9 : 0] rd_addr;
     output reg [16*16-1 : 0] dout;
 
-    reg [16-1:0] mem[0:425-1];
+    reg [16-1:0] mem[0:11152-1];
     // integer     i;
     // initial
     // begin

@@ -1,4 +1,3 @@
-//仿真用的16*20_64
 module sram_cnn1 (
         clk,
         rst_n,
@@ -12,13 +11,13 @@ module sram_cnn1 (
     input wire clk;  //!主时钟
     input wire rst_n;  //!复位
     input wire wr_en;
-    input wire [9 : 0] wr_addr;
+    input wire [$clog2(12*12)-1:0] wr_addr;
     input wire [16*16-1 : 0] din;
     input wire rd_en;
-    input wire [13:0] rd_addr;
+    input wire [$clog2(12*12*16)-1:0] rd_addr;
     output reg [15 : 0] dout;
 
-    reg [16-1:0] mem[0:24*24*16-1];
+    reg [16-1:0] mem[0:12*12*16-1];
     integer     i;
     // initial
     // begin
@@ -28,7 +27,7 @@ module sram_cnn1 (
     begin
         if(!rst_n)
         begin
-            for(i= 0;i < 24*24*16 ; i=i+1)
+            for(i= 0;i < 12*12*16 ; i=i+1)
             begin
                 mem[i]<=0;
             end
