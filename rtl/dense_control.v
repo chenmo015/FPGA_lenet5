@@ -172,12 +172,12 @@ module dense_control (
             D1_PREPARE:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 425 + data_cnt;
+                sram_weight_rdaddr = data_cnt;
             end
             D1_CALCULATE:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 425 + data_cnt;
+                sram_weight_rdaddr = data_cnt;
             end
             D1_FINISH:
             begin
@@ -187,12 +187,12 @@ module dense_control (
             D2_PREPARE:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 425+256 + data_cnt;
+                sram_weight_rdaddr = 256 + data_cnt;
             end
             D2_CALCULATE:
             begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 425+256 + data_cnt;
+                sram_weight_rdaddr = 256 + data_cnt;
             end
             D2_FINISH:
             begin
@@ -219,12 +219,12 @@ module dense_control (
             D1_PREPARE:
             begin
                 sram_bias_rd     = 1;
-                sram_bias_rdaddr = 2;
+                sram_bias_rdaddr = 0;
             end
             D2_PREPARE:
             begin
                 sram_bias_rd     = 1;
-                sram_bias_rdaddr = 3;
+                sram_bias_rdaddr = 1;
             end
             default:
             begin

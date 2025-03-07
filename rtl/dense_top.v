@@ -74,7 +74,7 @@ module dense_top (
                     .wr_addr(0),
                     .din(0),
                     .rd_en(sram_weight_rd),
-                    .rd_addr(sram_weight_rdaddr),
+                    .rd_addr(425+sram_weight_rdaddr),
                     .dout(sram_weight_dout)
                 );
     sram_bias sram_bias_inst (
@@ -84,7 +84,7 @@ module dense_top (
                   .wr_addr(0),
                   .din(0),
                   .rd_en(sram_bias_rd),
-                  .rd_addr(sram_bias_rdaddr),
+                  .rd_addr(2+sram_bias_rdaddr),
                   .dout(sram_bias_dout)
               );
 
