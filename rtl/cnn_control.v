@@ -18,7 +18,7 @@ module cnn_control (
         sram_cnn1_wraddr,
         sram_cnn1_rd,
         sram_cnn1_rdaddr,
-        cnn_mux21_sel,
+        mux21_cnn_sel,
         sram_cnn2_wr,
         sram_cnn2_wraddr,
         finish,
@@ -31,7 +31,7 @@ module cnn_control (
     output reg sram_din_rd;
     output reg [9:0] sram_din_rdaddr;
     output reg sram_weight_rd;
-    output reg [8:0] sram_weight_rdaddr;
+    output reg [9:0] sram_weight_rdaddr;
     output reg pe_array_sel;
     output reg sram_bias_rd;
     output reg [1:0] sram_bias_rdaddr;
@@ -41,7 +41,7 @@ module cnn_control (
     output reg [9 : 0] sram_cnn1_wraddr;
     output reg sram_cnn1_rd;
     output reg [13:0] sram_cnn1_rdaddr;
-    output reg cnn_mux21_sel;
+    output reg mux21_cnn_sel;
     output reg sram_cnn2_wr;
     output reg [5:0] sram_cnn2_wraddr;
     output reg finish;
@@ -152,27 +152,27 @@ module cnn_control (
     end
 
 
-    // //finish
-    // always @(posedge clk or negedge rst_n)
-    // begin
-    //     if (!rst_n)
-    //     begin
-    //         finish <= 0;
-    //     end
-    //     else
-    //     begin
-    //         case (state)
-    //             SECOND_FINISH:
-    //             begin
-    //                 finish <= 1;
-    //             end
-    //             default:
-    //             begin
-    //                 finish <= 0;
-    //             end
-    //         endcase
-    //     end
-    // end
+    //finish
+    always @(posedge clk or negedge rst_n)
+    begin
+        if (!rst_n)
+        begin
+            finish <= 0;
+        end
+        else
+        begin
+            case (state)
+                SECOND_FINISH:
+                begin
+                    finish <= 1;
+                end
+                default:
+                begin
+                    finish <= 0;
+                end
+            endcase
+        end
+    end
 
     ///counter控制逻辑
     always @(*) begin
@@ -509,35 +509,35 @@ module cnn_control (
         case (state)
             IDLE:
             begin
-                cnn_mux21_sel = 0;
+                mux21_cnn_sel = 0;
             end
             FIRST_PREPAER:
             begin
-                cnn_mux21_sel = 0;
+                mux21_cnn_sel = 0;
             end
             FIRST_CALCULATE:
             begin
-                cnn_mux21_sel = 0;
+                mux21_cnn_sel = 0;
             end
             FIRST_FINISH:
             begin
-                cnn_mux21_sel = 0;
+                mux21_cnn_sel = 0;
             end
             SECOND_PREPAER:
             begin
-                cnn_mux21_sel = 1;
+                mux21_cnn_sel = 1;
             end
             SECOND_CALCULATE:
             begin
-                cnn_mux21_sel = 1;
+                mux21_cnn_sel = 1;
             end
             SECOND_FINISH:
             begin
-                cnn_mux21_sel = 1;
+                mux21_cnn_sel = 1;
             end
             default:
             begin
-                cnn_mux21_sel = 0;
+                mux21_cnn_sel = 0;
             end
         endcase
     end
@@ -625,10 +625,10 @@ module cnn_control (
                 end
                 SECOND_CALCULATE: begin
                     if (pooling_data_valid) begin
-                        sram_cnn2_wraddr <= sram_cnn1_wraddr + 1;
+                        sram_cnn2_wraddr <= sram_cnn2_wraddr + 1;
                     end
                     else begin
-                        sram_cnn2_wraddr <= sram_cnn1_wraddr;
+                        sram_cnn2_wraddr <= sram_cnn2_wraddr;
                     end
                 end
                 SECOND_FINISH: begin

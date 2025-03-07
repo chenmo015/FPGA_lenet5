@@ -16,7 +16,7 @@ module top_control (
         sram_cnn1_wraddr,
         sram_cnn1_rd,
         sram_cnn1_rdaddr,
-        cnn_mux21_sel,
+        mux21_cnn_sel,
         sram_cnn2_wr,
         sram_cnn2_wraddr,
         sram_cnn2_rd,
@@ -26,16 +26,18 @@ module top_control (
         sram_dense1_rd,
         sram_dense1_rdaddr,
         mux21_dense_sel,
+        pe_array_sel,
+        mux21_top_sel,
         finish
     );
     input wire clk;  //!主时钟
     input wire rst_n;  //!复位
     input wire en;
     input wire pooling_data_valid;
-    output reg sram_din_rd;
-    output reg [9:0] sram_din_rdaddr;
+    output wire sram_din_rd;
+    output wire [9:0] sram_din_rdaddr;
     output reg sram_weight_rd;
-    output reg [8:0] sram_weight_rdaddr;
+    output reg [9:0] sram_weight_rdaddr;
     output reg sram_bias_rd;
     output reg [1:0] sram_bias_rdaddr;
     output wire pooling_array_en;
@@ -44,7 +46,7 @@ module top_control (
     output wire [9 : 0] sram_cnn1_wraddr;
     output wire sram_cnn1_rd;
     output wire [13:0] sram_cnn1_rdaddr;
-    output wire cnn_mux21_sel;
+    output wire mux21_cnn_sel;
     output wire sram_cnn2_wr;
     output wire [5:0] sram_cnn2_wraddr;
     output wire sram_cnn2_rd;
@@ -54,6 +56,8 @@ module top_control (
     output wire sram_dense1_rd;
     output wire [3:0] sram_dense1_rdaddr;
     output wire mux21_dense_sel;
+    output reg  pe_array_sel;
+    output reg mux21_top_sel;
     output wire finish;
 
 
@@ -68,21 +72,21 @@ module top_control (
     // cnn_control信号
     reg cnn_en;
     wire cnn_sram_weight_rd;
-    wire [8:0] cnn_sram_weight_rdaddr;
+    wire [9:0] cnn_sram_weight_rdaddr;
     wire cnn_pe_array_sel;
     wire cnn_sram_bias_rd;
-    wire [3:0] cnn_sram_bias_rdaddr;
+    wire [1:0] cnn_sram_bias_rdaddr;
     wire cnn_finish;
-    wire [3:0] cnn_state;
+
 
 
     // dense_control信号
     reg dense_en;
     wire dense_sram_weight_rd;
-    wire [$clog2(20*128)-1:0] dense_sram_weight_rdaddr;
+    wire [9:0] dense_sram_weight_rdaddr;
     wire dense_pe_array_sel;
     wire dense_sram_bias_rd;
-    wire [3:0] dense_sram_bias_rdaddr;
+    wire [1:0] dense_sram_bias_rdaddr;
     wire dense_finish;
 
 
@@ -133,6 +137,104 @@ module top_control (
     end
 
 
+        ///MARK:sram_weight读控制
+    always @(*)
+    begin
+        case (state)
+            IDLE:
+            begin
+                sram_weight_rd     = 0;
+                sram_weight_rdaddr = 0;
+            end
+            CNN:
+            begin
+                sram_weight_rd     = cnn_sram_weight_rd;
+                sram_weight_rdaddr = cnn_sram_weight_rdaddr;
+            end
+            DENSE:
+            begin
+                sram_weight_rd     = dense_sram_weight_rd;
+                sram_weight_rdaddr = dense_sram_weight_rdaddr + 425;
+            end
+            default:
+            begin
+                sram_weight_rd     = 0;
+                sram_weight_rdaddr = 0;
+            end
+        endcase
+    end
+    ///MARK:mux31_top_sel控制
+    always @(*)
+    begin
+        case (state)
+            IDLE:
+            begin
+                mux21_top_sel = 0;
+            end
+            CNN:
+            begin
+                mux21_top_sel = 0;
+            end
+            DENSE:
+            begin
+                mux21_top_sel = 1;
+            end
+            default:
+            begin
+                mux21_top_sel = 0;
+            end
+        endcase
+    end
+    ///MARK:sram_bias读控制
+    always @(*)
+    begin
+        case (state)
+            IDLE:
+            begin
+                sram_bias_rd     = 0;
+                sram_bias_rdaddr = 0;
+            end
+            CNN:
+            begin
+                sram_bias_rd     = cnn_sram_bias_rd;
+                sram_bias_rdaddr = cnn_sram_bias_rdaddr;
+            end
+            DENSE:
+            begin
+                sram_bias_rd     = dense_sram_bias_rd;
+                sram_bias_rdaddr = dense_sram_bias_rdaddr + 2;
+            end
+            default:
+            begin
+                sram_bias_rd     = 0;
+                sram_bias_rdaddr = 0;
+            end
+        endcase
+    end
+
+    ///MARK:pe_array_sel控制
+    always @(*)
+    begin
+        case (state)
+            IDLE:
+            begin
+                pe_array_sel = 0;
+            end
+            CNN:
+            begin
+                pe_array_sel = cnn_pe_array_sel;
+            end
+            DENSE:
+            begin
+                pe_array_sel = dense_pe_array_sel;
+            end
+            default:
+            begin
+                pe_array_sel = 0;
+            end
+        endcase
+    end
+
     cnn_control u_cnn_control (
                     .clk               (clk),
                     .rst_n             (rst_n),
@@ -152,7 +254,7 @@ module top_control (
                     .sram_cnn1_wraddr  (sram_cnn1_wraddr),
                     .sram_cnn1_rd      (sram_cnn1_rd),
                     .sram_cnn1_rdaddr  (sram_cnn1_rdaddr),
-                    .cnn_mux21_sel     (cnn_mux21_sel),
+                    .mux21_cnn_sel     (mux21_cnn_sel),
                     .sram_cnn2_wr      (sram_cnn2_wr),
                     .sram_cnn2_wraddr  (sram_cnn2_wraddr),
                     .finish            (cnn_finish)
@@ -161,7 +263,7 @@ module top_control (
     dense_control u_dense_control (
                       .clk  (clk),
                       .rst_n(rst_n),
-                      .en   (en),
+                      .en   (dense_en),
 
                       .sram_cnn2_rd      (sram_cnn2_rd),
                       .sram_cnn2_rdaddr  (sram_cnn2_rdaddr),

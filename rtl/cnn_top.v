@@ -10,7 +10,7 @@ module cnn_top (
     input wire en;
 
 
-    wire [8:0] sram_weight_rdaddr;
+    wire [9:0] sram_weight_rdaddr;
     wire [9:0] sram_din_rdaddr;
     wire sram_din_rd;
     wire [15:0] sram_din_dout;
@@ -28,8 +28,8 @@ module cnn_top (
     wire [16*16-1: 0] pooling_array_dout;
     wire pooling_data_valid;
 
-    wire cnn_mux21_sel;
-    wire [15:0]cnn_mux21_dout;
+    wire mux21_cnn_sel;
+    wire [15:0]mux21_cnn_dout;
 
 
 
@@ -63,7 +63,7 @@ module cnn_top (
                      .sram_cnn1_wraddr(sram_cnn1_wraddr),
                      .sram_cnn1_rd(sram_cnn1_rd),
                      .sram_cnn1_rdaddr(sram_cnn1_rdaddr),
-                     .cnn_mux21_sel(cnn_mux21_sel),
+                     .mux21_cnn_sel(mux21_cnn_sel),
                      .sram_cnn2_wr(sram_cnn2_wr),
                      .sram_cnn2_wraddr(sram_cnn2_wraddr)
                     //  .finish(finish)
@@ -101,18 +101,18 @@ module cnn_top (
                    .dout(sram_bias_dout)
                );
 
-    mux21  cnn_mux21_inst (
+    mux21  mux21_cnn_inst (
                .a(sram_din_dout),
                .b(sram_cnn1_dout),
-               .sel(cnn_mux21_sel),
-               .o(cnn_mux21_dout)
+               .sel(mux21_cnn_sel),
+               .o(mux21_cnn_dout)
            );
 
     pe_array  pe_array_inst (
                   .clk(clk),
                   .rst_n(rst_n),
                   .clear(0),
-                  .mult_a(cnn_mux21_dout),
+                  .mult_a(mux21_cnn_dout),
                   .mult_b(sram_weight_dout),
                   .add_c(sram_bias_dout),
                   .sel(pe_array_sel),

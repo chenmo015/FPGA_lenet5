@@ -27,11 +27,11 @@ module sram_cnn2 (
     begin
         if(!rst_n)
         begin
-            // for(i= 0;i < 12*12*16 ; i=i+1)
-            // begin
-            //     mem[i]<=0;
-            // end
-            $readmemh("sram_cnn2.txt",mem);
+            for(i= 0;i < 12*12*16 ; i=i+1)
+            begin
+                mem[i]<=0;
+            end
+            // $readmemh("sram_cnn2.txt",mem);
         end
         else
         begin
