@@ -1,5 +1,5 @@
 `default_nettype none
-module top_control (
+module net_control (
         clk,
         rst_n,
         en,

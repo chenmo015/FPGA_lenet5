@@ -1,5 +1,5 @@
 `default_nettype none
-module top (
+module net (
         clk,
         rst_n,
         en,
@@ -63,7 +63,7 @@ module top (
     wire [15:0]mux21_top_dout;
 
     wire dense_finish;
-    top_control  u_top_control (
+    net_control  u_net_control (
                      .clk                     ( clk                  ),
                      .rst_n                   ( rst_n                ),
                      .en                      ( en                   ),

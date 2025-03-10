@@ -1,6 +1,6 @@
 `timescale  1ns / 1ps
 
-module tb_top;
+module tb_net;
 
 // top Parameters
 parameter PERIOD  = 10;
