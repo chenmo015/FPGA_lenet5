@@ -66,5 +66,26 @@ module sram_cnn1 (
             end
         end
     end
+
+
+    // input wire clk;  //!主时钟
+    // input wire rst_n;  //!复位
+    // input wire wr_en;
+    // input wire [$clog2(12*12)-1:0] wr_addr;
+    // input wire [16*16-1 : 0] din;
+    // input wire rd_en;
+    // input wire [$clog2(12*12*16)-1:0] rd_addr;
+    // output wire [15 : 0] dout;
+
+    // blk_mem_gen_cnn1  sram_cnn1_ip (
+    //                       .clka(clk),    // input wire clka
+    //                       .wea(wr_en),      // input wire [0 : 0] wea
+    //                       .addra(wr_addr),  // input wire [7 : 0] addra
+    //                       .dina(din),    // input wire [255 : 0] dina
+    //                       .clkb(clk),    // input wire clkb
+    //                       .enb(rd_en),      // input wire enb
+    //                       .addrb(rd_addr),  // input wire [11 : 0] addrb
+    //                       .doutb(dout)  // output wire [15 : 0] doutb
+    //                   );
 endmodule
 

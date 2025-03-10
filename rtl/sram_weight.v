@@ -17,6 +17,8 @@ module sram_weight (
     input wire [9 : 0] rd_addr;
     output reg [16*16-1 : 0] dout;
 
+
+    //仿真用的傀儡罢了
     reg [16-1:0] mem[0:11152-1];
     // integer     i;
     // initial
@@ -70,5 +72,26 @@ module sram_weight (
             end
         end
     end
+
+    // input wire clk;  //!主时钟
+    // input wire rst_n;  //!复位
+    // input wire wr_en;
+    // input wire [13 : 0] wr_addr;
+    // input wire [15 : 0] din;
+    // input wire rd_en;
+    // input wire [9 : 0] rd_addr;
+    // output wire [16*16-1 : 0] dout;
+
+    // //召唤BRAM
+    // blk_mem_gen_weight sram_weight_ip (
+    //     .clka (clk),  // input wire clka
+    //     .wea  (wr_en),  // input wire [0 : 0] wea
+    //     .addra(wr_addr),  // input wire [15 : 0] addra
+    //     .dina (din),  // input wire [31 : 0] dina
+    //     .clkb (clk),  // input wire clkb
+    //     .enb  (rd_en),  // input wire enb
+    //     .addrb(rd_addr),  // input wire [10 : 0] addrb
+    //     .doutb(dout) // output wire [1023 : 0] doutb
+    // );
 endmodule
 

@@ -1,4 +1,3 @@
-//~ `New testbench
 `timescale  1ns / 1ps
 
 module tb_top;
@@ -13,6 +12,7 @@ reg   rst_n                                = 0 ;
 reg   en                                   = 0 ;
 
 // top Outputs
+wire  [3:0]  num_out                 ;
 wire  finish                               ;
 
 
@@ -21,14 +21,15 @@ begin
     forever #(PERIOD/2)  clk=~clk;
 end
 
-
 top  u_top (
-    .clk                     ( clk      ),
-    .rst_n                   ( rst_n    ),
-    .en                      ( en       ),
+    .clk                     ( clk                  ),
+    .rst_n                   ( rst_n                ),
+    .en                      ( en                   ),
 
-    .finish                  ( finish   )
+    .num_out                 ( num_out  [3:0] ),
+    .finish                  ( finish               )
 );
+
 
 initial
 begin

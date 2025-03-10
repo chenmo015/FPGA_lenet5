@@ -3,11 +3,13 @@ module top (
         clk,
         rst_n,
         en,
+        num_out,
         finish
     );
     input wire clk;  //!主时钟
     input wire rst_n;  //!复位
     input wire en;
+    output wire [3:0]num_out;
     output wire  finish;
 
     wire sram_din_rd;
@@ -56,8 +58,11 @@ module top (
     wire [15:0] sram_dense1_dout;
 
 
+
     wire mux21_top_sel;
     wire [15:0]mux21_top_dout;
+
+    wire dense_finish;
     top_control  u_top_control (
                      .clk                     ( clk                  ),
                      .rst_n                   ( rst_n                ),
@@ -88,7 +93,7 @@ module top (
                      .mux21_dense_sel         ( mux21_dense_sel      ),
                      .pe_array_sel            ( pe_array_sel         ),
                      .mux21_top_sel           ( mux21_top_sel        ),
-                     .finish                  ( finish               )
+                     .finish                  ( dense_finish         )
                  );
 
 
@@ -205,7 +210,14 @@ module top (
                        .out_data(pooling_array_dout),
                        .valid(pooling_data_valid)
                    );
-
+    max  max_inst (
+             .clk(clk),
+             .rst_n(rst_n),
+             .en(dense_finish),
+             .din(pe_array_dout[16*10-1:0]),
+             .valid(finish),
+             .dout(num_out)
+         );
 
     //////打印输出
     genvar i;
