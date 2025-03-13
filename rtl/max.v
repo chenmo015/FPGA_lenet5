@@ -23,14 +23,12 @@ module max (
     reg [3:0] index;  // 当前处理索引
     reg [3:0] max_index;  // 最大值索引
     reg [15:0] current_max;  // 当前最大值
-    reg start;  // 启动比较标志
     integer i;
     // 状态机控制
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             state <= IDLE;
             valid <= 0;
-            start <= 0;
             index <= 0;
             max_index <= 0;
             current_max <= 0;
@@ -44,7 +42,8 @@ module max (
             case (state)
                 IDLE: begin
                     valid <= 0;
-                    dout <= 0;
+                    index <= 0;
+                    dout <= dout;
                     if (en) begin  // 锁存数据
                         {data_reg[9], data_reg[8], data_reg[7], data_reg[6], data_reg[5], data_reg[4], data_reg[3], data_reg[2], data_reg[1], data_reg[0]} <= din;
                         state <= COMPARE;
@@ -87,7 +86,6 @@ module max (
                     end
                 end
             endcase
-
         end
     end
 

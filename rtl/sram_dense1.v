@@ -17,7 +17,7 @@ module sram_desnse1 (
     input wire [3:0] rd_addr;
     output reg [15 : 0] dout;
 
-    reg [16-1:0] mem[0:16];
+    reg [16-1:0] mem[0:15];
     integer     i;
     // initial
     // begin
@@ -27,7 +27,8 @@ module sram_desnse1 (
     begin
         if(!rst_n)
         begin
-            for(i= 0;i < 20*64 ; i=i+1)
+            dout<=0;
+            for(i= 0;i < 16 ; i=i+1)
             begin
                 mem[i]<=0;
             end

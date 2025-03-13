@@ -43,12 +43,12 @@ module net_control (
     output wire pooling_array_en;
     output wire rule_data_en;
     output wire sram_cnn1_wr;
-    output wire [9 : 0] sram_cnn1_wraddr;
+    output wire [$clog2(12*12)-1 : 0] sram_cnn1_wraddr;
     output wire sram_cnn1_rd;
-    output wire [13:0] sram_cnn1_rdaddr;
+    output wire [$clog2(12*12*16):0] sram_cnn1_rdaddr;
     output wire mux21_cnn_sel;
     output wire sram_cnn2_wr;
-    output wire [5:0] sram_cnn2_wraddr;
+    output wire [3:0] sram_cnn2_wraddr;
     output wire sram_cnn2_rd;
     output wire [7:0] sram_cnn2_rdaddr;
     output wire sram_dense1_wr;
@@ -108,6 +108,7 @@ module net_control (
                     end
                     else begin
                         state <= IDLE;
+                        cnn_en <= 0;
                     end
                 end
                 CNN: begin

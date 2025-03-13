@@ -17,7 +17,7 @@ module pooling_array (
     output wire valid;
 
     wire [15:0]temp_valid;
-    assign valid=temp_valid[0];
+    assign valid=&temp_valid;
     genvar i;
     generate
         for (i = 0; i < 16; i = i + 1)

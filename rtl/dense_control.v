@@ -36,7 +36,7 @@ module dense_control (
 
     reg [7:0] data_cnt;
 
-    reg [2:0] state;
+    reg [3:0] state;
     localparam IDLE = 4'd0;
 
     localparam D1_PREPARE = 4'd1;
@@ -48,79 +48,62 @@ module dense_control (
     localparam D2_FINISH = 4'd6;
 
     ///MARK:状态切换 data_cnt计数器
-    always @(posedge clk or negedge rst_n)
-    begin
-        if (!rst_n)
-        begin
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
             state    <= IDLE;
             data_cnt <= 0;
             finish<=0;
         end
-        else
-        begin
+        else begin
             case (state)
-                IDLE:
-                begin
+                IDLE: begin
                     finish<=0;
                     data_cnt <= 0;
-                    if (en)
-                    begin
+                    if (en) begin
                         state <= D1_PREPARE;
                     end
-                    else
-                    begin
+                    else begin
                         state <= IDLE;
                     end
                 end
-                D1_PREPARE:
-                begin
+                D1_PREPARE: begin
                     state    <= D1_CALCULATE;
                     data_cnt <= data_cnt + 1;
                 end
-                D1_CALCULATE:
-                begin
-                    if (data_cnt < 255)
-                    begin
+                D1_CALCULATE: begin
+                    if (data_cnt < 255) begin
                         data_cnt <= data_cnt + 1;
                         state    <= D1_CALCULATE;
                     end
-                    else
-                    begin
+                    else begin
                         data_cnt <= 0;
                         state    <= D1_FINISH;
                     end
                 end
-                D1_FINISH:
-                begin
+                D1_FINISH: begin
                     data_cnt <= 0;
                     state    <= D2_PREPARE;
                 end
-                D2_PREPARE:
-                begin
+                D2_PREPARE: begin
                     state    <= D2_CALCULATE;
                     data_cnt <= data_cnt + 1;
                 end
-                D2_CALCULATE:
-                begin
-                    if (data_cnt < 15)
-                    begin
+                D2_CALCULATE: begin
+                    if (data_cnt < 15) begin
                         data_cnt <= data_cnt + 1;
                         state    <= D2_CALCULATE;
                     end
-                    else
-                    begin
+                    else begin
                         data_cnt <= 0;
                         state    <= D2_FINISH;
                     end
                 end
-                D2_FINISH:
-                begin
+                D2_FINISH: begin
                     data_cnt <= 0;
                     state    <= IDLE;
                     finish<=1;
                 end
-                default:
-                begin
+                default: begin
                     state <= IDLE;
                 end
             endcase
@@ -129,31 +112,25 @@ module dense_control (
 
 
     ///MARK:sram_cnn2读控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            IDLE:
-            begin
+            IDLE: begin
                 sram_cnn2_rd     = 0;
                 sram_cnn2_rdaddr = 0;
             end
-            D1_PREPARE:
-            begin
+            D1_PREPARE: begin
                 sram_cnn2_rd     = 1;
                 sram_cnn2_rdaddr = data_cnt;
             end
-            D1_CALCULATE:
-            begin
+            D1_CALCULATE: begin
                 sram_cnn2_rd     = 1;
                 sram_cnn2_rdaddr = data_cnt;
             end
-            D1_FINISH:
-            begin
+            D1_FINISH: begin
                 sram_cnn2_rd     = 0;
                 sram_cnn2_rdaddr = 0;
             end
-            default:
-            begin
+            default: begin
                 sram_cnn2_rd     = 0;
                 sram_cnn2_rdaddr = 0;
             end
@@ -161,46 +138,37 @@ module dense_control (
     end
 
     ///MARK:sram_weight控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            IDLE:
-            begin
+            IDLE: begin
                 sram_weight_rd     = 0;
                 sram_weight_rdaddr = 0;
             end
-            D1_PREPARE:
-            begin
+            D1_PREPARE: begin
                 sram_weight_rd     = 1;
                 sram_weight_rdaddr = data_cnt;
             end
-            D1_CALCULATE:
-            begin
+            D1_CALCULATE: begin
                 sram_weight_rd     = 1;
                 sram_weight_rdaddr = data_cnt;
             end
-            D1_FINISH:
-            begin
+            D1_FINISH: begin
                 sram_weight_rd     = 0;
                 sram_weight_rdaddr = 0;
             end
-            D2_PREPARE:
-            begin
+            D2_PREPARE: begin
                 sram_weight_rd     = 1;
                 sram_weight_rdaddr = 256 + data_cnt;
             end
-            D2_CALCULATE:
-            begin
+            D2_CALCULATE: begin
                 sram_weight_rd     = 1;
                 sram_weight_rdaddr = 256 + data_cnt;
             end
-            D2_FINISH:
-            begin
+            D2_FINISH: begin
                 sram_weight_rd     = 0;
                 sram_weight_rdaddr = 0;
             end
-            default:
-            begin
+            default: begin
                 sram_weight_rd     = 0;
                 sram_weight_rdaddr = 0;
             end
@@ -208,55 +176,43 @@ module dense_control (
     end
 
     ///MARK:sram_bias控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            IDLE:
-            begin
+            IDLE: begin
                 sram_bias_rd     = 0;
                 sram_bias_rdaddr = 0;
             end
-            D1_PREPARE:
-            begin
+            D1_PREPARE: begin
                 sram_bias_rd     = 1;
                 sram_bias_rdaddr = 0;
             end
-            D2_PREPARE:
-            begin
+            D2_PREPARE: begin
                 sram_bias_rd     = 1;
                 sram_bias_rdaddr = 1;
             end
-            default:
-            begin
+            default: begin
                 sram_bias_rd     = 0;
                 sram_bias_rdaddr = 0;
             end
         endcase
     end
     ///MARK:pe_array_sel控制
-    always @(posedge clk or negedge rst_n)
-    begin
-        if (!rst_n)
-        begin
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
             pe_array_sel <= 0;
         end
-        else
-        begin
+        else begin
             case (state)
-                IDLE:
-                begin
+                IDLE: begin
                     pe_array_sel <= 0;
                 end
-                D1_PREPARE:
-                begin
+                D1_PREPARE: begin
                     pe_array_sel <= 1;
                 end
-                D2_PREPARE:
-                begin
+                D2_PREPARE: begin
                     pe_array_sel <= 1;
                 end
-                default:
-                begin
+                default: begin
                     pe_array_sel <= 0;
                 end
             endcase
@@ -264,16 +220,13 @@ module dense_control (
     end
 
     ///MARK:sram_dense1写控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            D1_FINISH:
-            begin
+            D1_FINISH: begin
                 sram_dense1_wr     = 1;
                 sram_dense1_wraddr = 0;
             end
-            default:
-            begin
+            default: begin
                 sram_dense1_wr     = 0;
                 sram_dense1_wraddr = 0;
             end
@@ -281,31 +234,25 @@ module dense_control (
     end
 
     ///MARK:sram_dense1读控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            IDLE:
-            begin
+            IDLE: begin
                 sram_dense1_rd     = 0;
                 sram_dense1_rdaddr = 0;
             end
-            D2_PREPARE:
-            begin
+            D2_PREPARE: begin
                 sram_dense1_rd     = 1;
                 sram_dense1_rdaddr = data_cnt;
             end
-            D2_CALCULATE:
-            begin
+            D2_CALCULATE: begin
                 sram_dense1_rd     = 1;
                 sram_dense1_rdaddr = data_cnt;
             end
-            D2_FINISH:
-            begin
+            D2_FINISH: begin
                 sram_dense1_rd     = 0;
                 sram_dense1_rdaddr = 0;
             end
-            default:
-            begin
+            default: begin
                 sram_dense1_rd     = 0;
                 sram_dense1_rdaddr = 0;
             end
@@ -313,39 +260,30 @@ module dense_control (
     end
 
     ///MARK:mux21_dense_sel控制
-    always @(*)
-    begin
+    always @(*) begin
         case (state)
-            IDLE:
-            begin
+            IDLE: begin
                 mux21_dense_sel=0;
             end
-            D1_PREPARE:
-            begin
+            D1_PREPARE: begin
                 mux21_dense_sel=0;
             end
-            D1_CALCULATE:
-            begin
+            D1_CALCULATE: begin
                 mux21_dense_sel=0;
             end
-            D1_FINISH:
-            begin
+            D1_FINISH: begin
                 mux21_dense_sel=1;
             end
-            D2_PREPARE:
-            begin
+            D2_PREPARE: begin
                 mux21_dense_sel=1;
             end
-            D2_CALCULATE:
-            begin
+            D2_CALCULATE: begin
                 mux21_dense_sel=1;
             end
-            D2_FINISH:
-            begin
+            D2_FINISH: begin
                 mux21_dense_sel=0;
             end
-            default:
-            begin
+            default: begin
                 mux21_dense_sel=0;
             end
         endcase

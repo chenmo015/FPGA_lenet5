@@ -1,13 +1,13 @@
 //四个最大池化
 module pooling (
-    clk,
-    rst_n,
-    en,
-    rule_data_en,
-    rule_data_in,
-    out_data,
-    valid
-);
+        clk,
+        rst_n,
+        en,
+        rule_data_en,
+        rule_data_in,
+        out_data,
+        valid
+    );
     input wire clk;  //!系统时钟
     input wire rst_n;  //!复位
     input wire en;  //!高电平有效

@@ -21,7 +21,7 @@ module cnn_control (
         mux21_cnn_sel,
         sram_cnn2_wr,
         sram_cnn2_wraddr,
-        finish,
+        finish
         // state
     );
     input wire clk;  //!主时钟
@@ -38,12 +38,12 @@ module cnn_control (
     output reg pooling_array_en;
     output reg rule_data_en;
     output reg sram_cnn1_wr;
-    output reg [9 : 0] sram_cnn1_wraddr;
+    output reg [$clog2(12*12)-1 : 0] sram_cnn1_wraddr;
     output reg sram_cnn1_rd;
-    output reg [13:0] sram_cnn1_rdaddr;
+    output reg [$clog2(12*12*16):0] sram_cnn1_rdaddr;
     output reg mux21_cnn_sel;
     output reg sram_cnn2_wr;
-    output reg [5:0] sram_cnn2_wraddr;
+    output reg [3:0] sram_cnn2_wraddr;
     output reg finish;
 
 
@@ -59,7 +59,7 @@ module cnn_control (
 
 
     reg counter_en;
-    reg [6:0] counter_height_set;
+    reg [4:0] counter_height_set;
     reg [4:0] target_length_width;
     wire [$clog2(5*5*16)-1:0] weight_addr_offset;
     wire [$clog2(12*12*16)-1:0] picture_addr_offset;
@@ -109,7 +109,6 @@ module cnn_control (
                 IDLE: begin
                     if (en) begin
                         state <= FIRST_PREPAER;
-                        // state <= SECOND_PREPAER;
                     end
                     else begin
                         state <= IDLE;
@@ -128,7 +127,6 @@ module cnn_control (
                 end
                 FIRST_FINISH: begin
                     state <= SECOND_PREPAER;
-                    // state <= IDLE;
                 end
                 SECOND_PREPAER: begin
                     state <= SECOND_CALCULATE;
