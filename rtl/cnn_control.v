@@ -59,19 +59,21 @@ module cnn_control (
 
 
     reg counter_en;
-    reg [4:0] counter_height_set;
-    reg [4:0] target_length_width;
+    reg [4:0] counter_channels_set;
+    reg [4:0] target_height_width;
     wire [$clog2(5*5*16)-1:0] weight_addr_offset;
     wire [$clog2(12*12*16)-1:0] picture_addr_offset;
     wire period_finish;
     wire counter_finish;
 
+
+
     cnn_counter cnn_counter_inst (
                     .clk(clk),
                     .rst_n(rst_n),
                     .en(counter_en),
-                    .picture_height(counter_height_set),
-                    .target_length_width(target_length_width),
+                    .in_channels(counter_channels_set),
+                    .target_height_width(target_height_width),
                     .weight_addr_offset(weight_addr_offset),
                     .picture_addr_offset(picture_addr_offset),
                     .period_finish(period_finish),
@@ -177,43 +179,43 @@ module cnn_control (
         case (state)
             IDLE: begin
                 counter_en          = 0;
-                target_length_width = 0;
-                counter_height_set  = 0;
+                target_height_width = 0;
+                counter_channels_set  = 0;
             end
             FIRST_PREPAER: begin
                 counter_en          = 1;
-                target_length_width = 12;
-                counter_height_set  = 1;
+                target_height_width = 12;
+                counter_channels_set  = 1;
             end
             FIRST_CALCULATE: begin
                 counter_en          = 1;
-                target_length_width = 12;
-                counter_height_set  = 1;
+                target_height_width = 12;
+                counter_channels_set  = 1;
             end
             FIRST_FINISH: begin
                 counter_en          = 0;
-                target_length_width = 0;
-                counter_height_set  = 0;
+                target_height_width = 0;
+                counter_channels_set  = 0;
             end
             SECOND_PREPAER: begin
                 counter_en          = 1;
-                target_length_width = 4;
-                counter_height_set  = 16;
+                target_height_width = 4;
+                counter_channels_set  = 16;
             end
             SECOND_CALCULATE: begin
                 counter_en          = 1;
-                target_length_width = 4;
-                counter_height_set  = 16;
+                target_height_width = 4;
+                counter_channels_set  = 16;
             end
             SECOND_FINISH: begin
                 counter_en          = 0;
-                target_length_width = 0;
-                counter_height_set  = 0;
+                target_height_width = 0;
+                counter_channels_set  = 0;
             end
             default: begin
                 counter_en          = 0;
-                target_length_width = 0;
-                counter_height_set  = 0;
+                target_height_width = 0;
+                counter_channels_set  = 0;
             end
         endcase
     end
