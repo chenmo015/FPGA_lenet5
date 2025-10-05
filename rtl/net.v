@@ -226,45 +226,51 @@ module net (
             .dout(num_out)
         );
 
-    // //////打印输出
-    // genvar i;
-    // integer j = 0;
-    // integer conv2_num = 0;
-    // generate
-    //     for (i = 0; i < 16; i = i + 1) begin : inst
-    //         always @(posedge clk) begin
-    //             if (sram_cnn2_wr) begin
-    //                 if (i == 0) begin
-    //                     $display("--------------%d -------------", conv2_num);
-    //                     conv2_num = conv2_num + 1;
-    //                     $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
-    //                 end
-    //                 else begin
-    //                     $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
-    //                 end
+    //////打印输出
+    genvar i;
+    integer j = 0;
 
-    //             end
-    //             if (sram_dense1_wr) begin
-    //                 if (i == 0) begin
-    //                     $display("--------------%d -------------", j);
-    //                     j = j + 1;
-    //                     $display("%d %04h  ", i, relu_array_dout[16*i+15:16*i]);
-    //                 end
-    //                 else begin
-    //                     $display("%d %04h  ", i, relu_array_dout[16*i+15:16*i]);
-    //                 end
-    //             end
+    generate
+        for (i = 0; i < 16; i = i + 1) begin : inst
+            always @(posedge clk) begin
+                if (sram_cnn1_wr) begin
+                    if (i == 0) begin
+                        $display("conv1------------%d -------------", sram_cnn1_wraddr);
+                        $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
+                    end
+                    else begin
+                        $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
+                    end
+                end
+                if (sram_cnn2_wr) begin
+                    if (i == 0) begin
+                        $display("conv2------------%d -------------", sram_cnn2_wraddr);
+                        $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
+                    end
+                    else begin
+                        $display("%d %04h  ", i, pooling_array_dout[16*i+15:16*i]);
+                    end
+                end
+                if (sram_dense1_wr) begin
+                    if (i == 0) begin
+                        $display("dense1----------%d -------------", sram_dense1_wraddr);
+                        $display("%d %04h  ", i, relu_array_dout[16*i+15:16*i]);
+                    end
+                    else begin
+                        $display("%d %04h  ", i, relu_array_dout[16*i+15:16*i]);
+                    end
+                end
 
-    //             if (finish) begin
-    //                 if (i == 0) begin
-    //                     $display("---end-----",);
-    //                     $display("%d %04h  ", i, pe_array_dout[16*i+15:16*i]);
-    //                 end
-    //                 else begin
-    //                     $display("%d %04h  ", i, pe_array_dout[16*i+15:16*i]);
-    //                 end
-    //             end
-    //         end
-    //     end
-    // endgenerate
+                if (dense_finish) begin
+                    if (i == 0) begin
+                        $display("---end-----",);
+                        $display("%d %04h  ", i, pe_array_dout[16*i+15:16*i]);
+                    end
+                    else begin
+                        $display("%d %04h  ", i, pe_array_dout[16*i+15:16*i]);
+                    end
+                end
+            end
+        end
+    endgenerate
 endmodule  //top

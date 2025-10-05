@@ -1,0 +1,22 @@
+
+*** Running vivado
+    with args -log blk_mem_gen_bias.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_bias.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source blk_mem_gen_bias.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 999.730 ; gain = 117.328
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: blk_mem_gen_bias
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 7d175f889251e36d to dir: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/7/d/7d175f889251e36d/blk_mem_gen_bias.dcp to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/blk_mem_gen_bias.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/7/d/7d175f889251e36d/blk_mem_gen_bias_sim_netlist.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/blk_mem_gen_bias_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/7/d/7d175f889251e36d/blk_mem_gen_bias_sim_netlist.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/blk_mem_gen_bias_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/7/d/7d175f889251e36d/blk_mem_gen_bias_stub.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/blk_mem_gen_bias_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/7/d/7d175f889251e36d/blk_mem_gen_bias_stub.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/blk_mem_gen_bias_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP blk_mem_gen_bias, cache-ID = 7d175f889251e36d.
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 18 21:46:02 2025...

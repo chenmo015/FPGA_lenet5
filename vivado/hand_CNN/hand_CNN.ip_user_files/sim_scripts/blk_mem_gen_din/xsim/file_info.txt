@@ -1,0 +1,2 @@
+blk_mem_gen_din.v,verilog,xil_defaultlib,../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_din/sim/blk_mem_gen_din.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

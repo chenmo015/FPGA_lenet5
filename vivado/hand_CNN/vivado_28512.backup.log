@@ -1,0 +1,611 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Sep 11 14:21:40 2025
+# Process ID: 28512
+# Current directory: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent27896 D:\Vivado_project\hand_cnn\fpga_A35T\vivado\hand_CNN\hand_CNN.xpr
+# Log file: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/vivado.log
+# Journal file: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN\vivado.jou
+# Running On: LAPTOP-LPVALG78, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 16, Host memory: 34124 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Vitis/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vitis/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-2162] IP 'xbip_multadd_0' is locked:
+* Current project part 'xc7a35tlfgg484-2L' and the part 'xc7z020clg400-1' used to customize the IP 'xbip_multadd_0' do not match.
+open_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:11 . Memory (MB): peak = 1788.066 ; gain = 335.430
+update_compile_order -fileset sources_1
+WARNING: [Vivado 12-4144] IP run xbip_multadd_0_synth_1 is available but is out of date. Since the IP is locked, the synthesis checkpoint cannot be updated. The out-of-date checkpoint will be used and it may result in incorrect behavior.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run the Tcl command 'report_ip_status' for more information.
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7a35tlfgg484-2L
+WARNING: [Vivado_Tcl 4-393] The 'Synthesis' target of the following IPs are stale, please generate the output products using the generate_target or synth_ip command before running synth_design.
+D:/Vivado_project/hand_cnn/fpga_A35T/ip/xbip_multadd_0_1/xbip_multadd_0.xci
+
+Top: hand_top
+INFO: [Device 21-403] Loading part xc7a35tlfgg484-2L
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vitis/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2533.949 ; gain = 393.699
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'hand_top' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/hand_top.v:2]
+INFO: [Synth 8-6157] synthesizing module 'din_receive' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/din_receive.v:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/uart_rx.v:1]
+	Parameter CLK_FRE bound to: 50 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter PARITY_ON bound to: 0 - type: integer 
+	Parameter PARITY_TYPE bound to: 0 - type: integer 
+	Parameter BAUD_RATE bound to: 50000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/uart_rx.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'din_receive' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/din_receive.v:2]
+INFO: [Synth 8-6157] synthesizing module 'delay' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/delay.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'delay' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/delay.v:1]
+INFO: [Synth 8-6157] synthesizing module 'net' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:2]
+INFO: [Synth 8-6157] synthesizing module 'net_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net_control.v:2]
+INFO: [Synth 8-6157] synthesizing module 'cnn_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_control.v:3]
+INFO: [Synth 8-6157] synthesizing module 'cnn_counter' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_counter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_counter' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_counter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_control.v:3]
+INFO: [Synth 8-6157] synthesizing module 'dense_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/dense_control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'dense_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/dense_control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'net_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net_control.v:2]
+WARNING: [Synth 8-689] width (12) of port connection 'sram_cnn1_rdaddr' does not match port width (13) of module 'net_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:90]
+INFO: [Synth 8-6157] synthesizing module 'sram_din' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_din.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_din' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_din_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_din' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_din_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_din' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_din.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_weight' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_weight.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_weight' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_weight_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_weight' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_weight_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_weight' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_weight.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_bias' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_bias.v:2]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_bias' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_bias_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_bias' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_bias_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_bias' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_bias.v:2]
+INFO: [Synth 8-6157] synthesizing module 'sram_cnn1' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_cnn1' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_cnn1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_cnn1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_cnn2' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_cnn2' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_cnn2' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_cnn2' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_desnse1' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_dense1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sram_desnse1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_dense1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mux21' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mux21.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mux21' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mux21.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pe_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_array.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pe_v10' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_v10.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mult_add' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mult_add.v:1]
+INFO: [Synth 8-6157] synthesizing module 'xbip_multadd_0' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/xbip_multadd_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'xbip_multadd_0' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/xbip_multadd_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mult_add' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mult_add.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pe_v10' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_v10.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pe_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_array.v:1]
+INFO: [Synth 8-6157] synthesizing module 'relu_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/relu_array.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'relu_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/relu_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pooling_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pooling' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pooling' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pooling_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'max' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:42]
+INFO: [Synth 8-6155] done synthesizing module 'max' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'net' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:2]
+INFO: [Synth 8-6157] synthesizing module 'seg_driver' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/seg_driver.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'seg_driver' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/seg_driver.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'hand_top' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/hand_top.v:2]
+WARNING: [Synth 8-7129] Port rst_n in module sram_cnn2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_cnn1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_bias is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_weight is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_din is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2638.062 ; gain = 497.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2655.883 ; gain = 515.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2655.883 ; gain = 515.633
+---------------------------------------------------------------------------------
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.dcp' for cell 'net_inst/sram_din/sram_din_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.dcp' for cell 'net_inst/sram_weight_inst/sram_weight_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.dcp' for cell 'net_inst/sram_bias_inst/sram_bias_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn1/blk_mem_gen_cnn1.dcp' for cell 'net_inst/sram_cnn1_inst/sram_cnn1_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn2/blk_mem_gen_cnn2.dcp' for cell 'net_inst/sram_cnn2_inst/sram_cnn2_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0.dcp' for cell 'net_inst/pe_array_inst/inst[0].u_pe_v10/u_mult_add/mult_add_ip'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.169 . Memory (MB): peak = 2686.430 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 37 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/constrs_1/new/net.xdc]
+Finished Parsing XDC File [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/constrs_1/new/net.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2751.152 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:16 ; elapsed = 00:00:11 . Memory (MB): peak = 2780.805 ; gain = 640.555
+74 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:15 . Memory (MB): peak = 2780.805 ; gain = 943.203
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+upgrade_ip -srcset xbip_multadd_0 -vlnv xilinx.com:ip:xbip_multadd:3.0 [get_ips  xbip_multadd_0] -log ip_upgrade.log
+Upgrading 'xbip_multadd_0'
+INFO: [Project 1-386] Moving file 'D:/Vivado_project/hand_cnn/fpga_A35T/ip/xbip_multadd_0_1/xbip_multadd_0.xci' from fileset 'xbip_multadd_0' to fileset 'sources_1'.
+INFO: [IP_Flow 19-3420] Updated xbip_multadd_0 to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xbip_multadd_0'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips xbip_multadd_0] -no_script -sync -force -quiet
+update_compile_order -fileset sources_1
+generate_target all [get_files D:/Vivado_project/hand_cnn/fpga_A35T/ip/xbip_multadd_0_1/xbip_multadd_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xbip_multadd_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xbip_multadd_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xbip_multadd_0'...
+create_ip_run [get_files -of_objects [get_fileset sources_1] D:/Vivado_project/hand_cnn/fpga_A35T/ip/xbip_multadd_0_1/xbip_multadd_0.xci]
+launch_runs xbip_multadd_0_synth_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: xbip_multadd_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 214e7794505c75b0 to dir: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0.dcp to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.v to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.vhdl to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.v to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.vhdl to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP xbip_multadd_0, cache-ID = 214e7794505c75b0; cache size = 6.500 MB.
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/Vivado_project/hand_cnn/fpga_A35T/ip/xbip_multadd_0_1/xbip_multadd_0.xci' is already up-to-date
+[Sat Sep 13 14:35:29 2025] Launched xbip_multadd_0_synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/runme.log
+wait_on_run xbip_multadd_0_synth_1
+[Sat Sep 13 14:35:29 2025] Waiting for xbip_multadd_0_synth_1 to finish...
+[Sat Sep 13 14:35:34 2025] Waiting for xbip_multadd_0_synth_1 to finish...
+[Sat Sep 13 14:35:39 2025] Waiting for xbip_multadd_0_synth_1 to finish...
+[Sat Sep 13 14:35:45 2025] Waiting for xbip_multadd_0_synth_1 to finish...
+[Sat Sep 13 14:35:55 2025] Waiting for xbip_multadd_0_synth_1 to finish...
+
+*** Running vivado
+    with args -log xbip_multadd_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source xbip_multadd_0.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xbip_multadd_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1001.465 ; gain = 117.070
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: xbip_multadd_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 214e7794505c75b0 to dir: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0.dcp to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP xbip_multadd_0, cache-ID = 214e7794505c75b0.
+INFO: [Common 17-206] Exiting Vivado at Sat Sep 13 14:35:54 2025...
+[Sat Sep 13 14:36:00 2025] xbip_multadd_0_synth_1 finished
+wait_on_runs: Time (s): cpu = 00:00:02 ; elapsed = 00:00:30 . Memory (MB): peak = 2858.301 ; gain = 9.195
+refresh_design
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vitis/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2905.395 ; gain = 47.094
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'hand_top' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/hand_top.v:2]
+INFO: [Synth 8-6157] synthesizing module 'din_receive' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/din_receive.v:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/uart_rx.v:1]
+	Parameter CLK_FRE bound to: 50 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter PARITY_ON bound to: 0 - type: integer 
+	Parameter PARITY_TYPE bound to: 0 - type: integer 
+	Parameter BAUD_RATE bound to: 50000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/uart_rx.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'din_receive' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/din_receive.v:2]
+INFO: [Synth 8-6157] synthesizing module 'delay' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/delay.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'delay' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/delay.v:1]
+INFO: [Synth 8-6157] synthesizing module 'net' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:2]
+INFO: [Synth 8-6157] synthesizing module 'net_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net_control.v:2]
+INFO: [Synth 8-6157] synthesizing module 'cnn_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_control.v:3]
+INFO: [Synth 8-6157] synthesizing module 'cnn_counter' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_counter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_counter' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_counter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/cnn_control.v:3]
+INFO: [Synth 8-6157] synthesizing module 'dense_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/dense_control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'dense_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/dense_control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'net_control' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net_control.v:2]
+WARNING: [Synth 8-689] width (12) of port connection 'sram_cnn1_rdaddr' does not match port width (13) of module 'net_control' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:90]
+INFO: [Synth 8-6157] synthesizing module 'sram_din' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_din.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_din' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_din_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_din' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_din_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_din' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_din.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_weight' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_weight.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_weight' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_weight_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_weight' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_weight_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_weight' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_weight.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_bias' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_bias.v:2]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_bias' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_bias_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_bias' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_bias_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_bias' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_bias.v:2]
+INFO: [Synth 8-6157] synthesizing module 'sram_cnn1' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_cnn1' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_cnn1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_cnn1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_cnn2' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_cnn2' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_cnn2' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/blk_mem_gen_cnn2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'sram_cnn2' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_cnn2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sram_desnse1' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_dense1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sram_desnse1' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/sram_dense1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mux21' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mux21.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mux21' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mux21.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pe_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_array.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pe_v10' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_v10.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mult_add' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mult_add.v:1]
+INFO: [Synth 8-6157] synthesizing module 'xbip_multadd_0' [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/xbip_multadd_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'xbip_multadd_0' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/.Xil/Vivado-28512-LAPTOP-LPVALG78/realtime/xbip_multadd_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mult_add' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/mult_add.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pe_v10' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_v10.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pe_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pe_array.v:1]
+INFO: [Synth 8-6157] synthesizing module 'relu_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/relu_array.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'relu_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/relu_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pooling_array' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pooling' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pooling' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pooling_array' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/pooling_array.v:2]
+INFO: [Synth 8-6157] synthesizing module 'max' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:42]
+INFO: [Synth 8-6155] done synthesizing module 'max' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/max.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'net' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/net.v:2]
+INFO: [Synth 8-6157] synthesizing module 'seg_driver' [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/seg_driver.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'seg_driver' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/seg_driver.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'hand_top' (0#1) [D:/Vivado_project/hand_cnn/fpga_A35T/rtl/hand_top.v:2]
+WARNING: [Synth 8-7129] Port rst_n in module sram_cnn2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_cnn1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_bias is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_weight is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module sram_din is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3013.164 ; gain = 154.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3036.066 ; gain = 177.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3036.066 ; gain = 177.766
+---------------------------------------------------------------------------------
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.dcp' for cell 'net_inst/sram_din/sram_din_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.dcp' for cell 'net_inst/sram_weight_inst/sram_weight_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.dcp' for cell 'net_inst/sram_bias_inst/sram_bias_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn1/blk_mem_gen_cnn1.dcp' for cell 'net_inst/sram_cnn1_inst/sram_cnn1_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn2/blk_mem_gen_cnn2.dcp' for cell 'net_inst/sram_cnn2_inst/sram_cnn2_ip'
+INFO: [Project 1-454] Reading design checkpoint 'd:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/xbip_multadd_0/xbip_multadd_0.dcp' for cell 'net_inst/pe_array_inst/inst[0].u_pe_v10/u_mult_add/mult_add_ip'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.190 . Memory (MB): peak = 3067.164 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 37 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/constrs_1/new/net.xdc]
+Finished Parsing XDC File [D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/constrs_1/new/net.xdc]
+Completed Processing XDC Constraints
+
+refresh_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 3067.164 ; gain = 208.863
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+can't read "c_xdevicefamily": no such variable
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/utils_1/imports/synth_1/cnn_counter.dcp with file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/hand_top.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+[Thu Sep 18 21:15:19 2025] Launched synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/runme.log
+[Thu Sep 18 21:15:19 2025] Launched impl_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2022.2
+  **** Build date : Oct 14 2022 at 05:18:10
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2022.2.0
+  ****** Build date   : Oct 05 2022-07:25:37
+    **** Build number : 2022.2.1664925937
+      ** Copyright 2017-2025 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:13 . Memory (MB): peak = 3071.070 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+open_hw_target: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 5077.461 ; gain = 2006.391
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_bias.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_bias.coe'
+set_property CONFIG.Coe_File {D:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_bias.coe} [get_ips blk_mem_gen_bias]
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_bias.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_bias.coe'
+generate_target all [get_files  D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'blk_mem_gen_bias'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'blk_mem_gen_bias'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'blk_mem_gen_bias'...
+export_ip_user_files -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.xci] -no_script -sync -force -quiet
+reset_run blk_mem_gen_bias_synth_1
+launch_runs blk_mem_gen_bias_synth_1 -jobs 24
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.xci' is already up-to-date
+[Thu Sep 18 21:45:36 2025] Launched blk_mem_gen_bias_synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_bias_synth_1/runme.log
+export_simulation -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_bias/blk_mem_gen_bias.xci] -directory D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/sim_scripts -ip_user_files_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files -ipstatic_source_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/modelsim} {questa=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/questa} {riviera=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/riviera} {activehdl=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_weight.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_weight.coe'
+set_property CONFIG.Coe_File {D:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_weight.coe} [get_ips blk_mem_gen_weight]
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_weight.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_weight.coe'
+generate_target all [get_files  D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'blk_mem_gen_weight'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'blk_mem_gen_weight'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'blk_mem_gen_weight'...
+export_ip_user_files -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.xci] -no_script -sync -force -quiet
+reset_run blk_mem_gen_weight_synth_1
+launch_runs blk_mem_gen_weight_synth_1 -jobs 24
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.xci' is already up-to-date
+[Thu Sep 18 21:46:12 2025] Launched blk_mem_gen_weight_synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/runme.log
+export_simulation -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_weight/blk_mem_gen_weight.xci] -directory D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/sim_scripts -ip_user_files_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files -ipstatic_source_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/modelsim} {questa=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/questa} {riviera=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/riviera} {activehdl=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_din.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_din.coe'
+set_property CONFIG.Coe_File {D:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_din.coe} [get_ips blk_mem_gen_din]
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/Vivado_project/hand_cnn/fpga_A35T/textfile/sram_din.coe' provided. It will be converted relative to IP Instance files '../../../../../../textfile/sram_din.coe'
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/utils_1/imports/synth_1/cnn_counter.dcp with file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/hand_top.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+[Thu Sep 18 21:46:54 2025] Launched synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/runme.log
+[Thu Sep 18 21:46:54 2025] Launched impl_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2022.2
+  **** Build date : Oct 14 2022 at 05:18:10
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2022.2.0
+  ****** Build date   : Oct 05 2022-07:25:37
+    **** Build number : 2022.2.1664925937
+      ** Copyright 2017-2025 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 5269.906 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+set_property CONFIG.Load_Init_File {false} [get_ips blk_mem_gen_din]
+generate_target all [get_files  D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'blk_mem_gen_din'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'blk_mem_gen_din'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'blk_mem_gen_din'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'blk_mem_gen_din'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'blk_mem_gen_din'...
+catch { config_ip_cache -export [get_ips -all blk_mem_gen_din] }
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: blk_mem_gen_din
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 15155b9bff06a34d to dir: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/1/5/15155b9bff06a34d/blk_mem_gen_din.dcp to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/1/5/15155b9bff06a34d/blk_mem_gen_din_sim_netlist.v to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/1/5/15155b9bff06a34d/blk_mem_gen_din_sim_netlist.vhdl to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/1/5/15155b9bff06a34d/blk_mem_gen_din_stub.v to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/1/5/15155b9bff06a34d/blk_mem_gen_din_stub.vhdl to d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.gen/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP blk_mem_gen_din, cache-ID = 15155b9bff06a34d; cache size = 6.500 MB.
+catch { [ delete_ip_run [get_ips -all blk_mem_gen_din] ] }
+INFO: [Project 1-386] Moving file 'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci' from fileset 'blk_mem_gen_din' to fileset 'sources_1'.
+export_ip_user_files -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci'
+export_simulation -of_objects [get_files D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci] -directory D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/sim_scripts -ip_user_files_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files -ipstatic_source_dir D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/modelsim} {questa=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/questa} {riviera=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/riviera} {activehdl=D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/utils_1/imports/synth_1/cnn_counter.dcp with file D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/hand_top.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.srcs/sources_1/ip/blk_mem_gen_din/blk_mem_gen_din.xci' is already up-to-date
+[Thu Sep 18 21:53:23 2025] Launched synth_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/synth_1/runme.log
+[Thu Sep 18 21:53:23 2025] Launched impl_1...
+Run output will be captured here: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2022.2
+  **** Build date : Oct 14 2022 at 05:18:10
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2022.2.0
+  ****** Build date   : Oct 05 2022-07:25:37
+    **** Build number : 2022.2.1664925937
+      ** Copyright 2017-2025 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 5269.906 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+close_hw_manager
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2022.2.0
+  ****** Build date   : Oct 05 2022-07:25:37
+    **** Build number : 2022.2.1664925937
+      ** Copyright 2017-2025 Xilinx, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/A30526CB6693
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/impl_1/hand_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+close_design
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Sep 19 16:49:33 2025...

@@ -1,0 +1,22 @@
+
+*** Running vivado
+    with args -log xbip_multadd_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source xbip_multadd_0.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xbip_multadd_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1001.465 ; gain = 117.070
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: xbip_multadd_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 214e7794505c75b0 to dir: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0.dcp to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_sim_netlist.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/2/1/214e7794505c75b0/xbip_multadd_0_stub.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/xbip_multadd_0_synth_1/xbip_multadd_0_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP xbip_multadd_0, cache-ID = 214e7794505c75b0.
+INFO: [Common 17-206] Exiting Vivado at Sat Sep 13 14:35:54 2025...

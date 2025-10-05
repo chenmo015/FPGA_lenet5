@@ -34,7 +34,7 @@ module dense_control (
     output reg mux21_dense_sel;
     output reg finish;
 
-    reg [7:0] data_cnt;
+    reg [8:0] data_cnt;//取算存问题这里迫不得已多一位以至于后面必须截位处理
 
     reg [3:0] state;
     localparam IDLE = 4'd0;
@@ -67,11 +67,13 @@ module dense_control (
                     end
                 end
                 D1_PREPARE: begin
+                    finish<=0;
                     state    <= D1_CALCULATE;
                     data_cnt <= data_cnt + 1;
                 end
                 D1_CALCULATE: begin
-                    if (data_cnt < 255) begin
+                    finish<=0;
+                    if (data_cnt < 256) begin//这里曾经有个bug，因为取算存问题CALCULATE必须为256个周期
                         data_cnt <= data_cnt + 1;
                         state    <= D1_CALCULATE;
                     end
@@ -81,29 +83,35 @@ module dense_control (
                     end
                 end
                 D1_FINISH: begin
+                    finish<=0;
                     data_cnt <= 0;
                     state    <= D2_PREPARE;
                 end
                 D2_PREPARE: begin
+                    finish<=0;
                     state    <= D2_CALCULATE;
                     data_cnt <= data_cnt + 1;
                 end
                 D2_CALCULATE: begin
-                    if (data_cnt < 15) begin
+                    if (data_cnt < 16) begin
                         data_cnt <= data_cnt + 1;
                         state    <= D2_CALCULATE;
+                        finish<=0;
                     end
                     else begin
                         data_cnt <= 0;
                         state    <= D2_FINISH;
+                        finish<=1;
                     end
                 end
                 D2_FINISH: begin
+                    finish<=0;
                     data_cnt <= 0;
                     state    <= IDLE;
-                    finish<=1;
                 end
                 default: begin
+                    finish<=0;
+                    data_cnt <= 0;
                     state <= IDLE;
                 end
             endcase
@@ -120,11 +128,11 @@ module dense_control (
             end
             D1_PREPARE: begin
                 sram_cnn2_rd     = 1;
-                sram_cnn2_rdaddr = data_cnt;
+                sram_cnn2_rdaddr = data_cnt[7:0];//保证位宽一致
             end
             D1_CALCULATE: begin
                 sram_cnn2_rd     = 1;
-                sram_cnn2_rdaddr = data_cnt;
+                sram_cnn2_rdaddr = data_cnt[7:0];
             end
             D1_FINISH: begin
                 sram_cnn2_rd     = 0;
@@ -146,11 +154,11 @@ module dense_control (
             end
             D1_PREPARE: begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = data_cnt;
+                sram_weight_rdaddr = data_cnt[7:0];
             end
             D1_CALCULATE: begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = data_cnt;
+                sram_weight_rdaddr = data_cnt[7:0];
             end
             D1_FINISH: begin
                 sram_weight_rd     = 0;
@@ -158,11 +166,11 @@ module dense_control (
             end
             D2_PREPARE: begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 256 + data_cnt;
+                sram_weight_rdaddr = 256 + data_cnt[3:0];
             end
             D2_CALCULATE: begin
                 sram_weight_rd     = 1;
-                sram_weight_rdaddr = 256 + data_cnt;
+                sram_weight_rdaddr = 256 + data_cnt[3:0];
             end
             D2_FINISH: begin
                 sram_weight_rd     = 0;
@@ -242,11 +250,11 @@ module dense_control (
             end
             D2_PREPARE: begin
                 sram_dense1_rd     = 1;
-                sram_dense1_rdaddr = data_cnt;
+                sram_dense1_rdaddr = data_cnt[3:0];
             end
             D2_CALCULATE: begin
                 sram_dense1_rd     = 1;
-                sram_dense1_rdaddr = data_cnt;
+                sram_dense1_rdaddr = data_cnt[3:0];
             end
             D2_FINISH: begin
                 sram_dense1_rd     = 0;
@@ -272,7 +280,7 @@ module dense_control (
                 mux21_dense_sel=0;
             end
             D1_FINISH: begin
-                mux21_dense_sel=1;
+                mux21_dense_sel=0;
             end
             D2_PREPARE: begin
                 mux21_dense_sel=1;
@@ -281,7 +289,7 @@ module dense_control (
                 mux21_dense_sel=1;
             end
             D2_FINISH: begin
-                mux21_dense_sel=0;
+                mux21_dense_sel=1;
             end
             default: begin
                 mux21_dense_sel=0;

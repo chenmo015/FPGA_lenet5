@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Sep 18 21:46:19 2025
+# Process ID: 8732
+# Current directory: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1
+# Command line: vivado.exe -log blk_mem_gen_weight.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_weight.tcl
+# Log file: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight.vds
+# Journal file: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1\vivado.jou
+# Running On: LAPTOP-LPVALG78, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 16, Host memory: 34124 MB
+#-----------------------------------------------------------
+source blk_mem_gen_weight.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1003.832 ; gain = 119.492
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: blk_mem_gen_weight
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry b0e55f0311cf3e85 to dir: D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/b/0/b0e55f0311cf3e85/blk_mem_gen_weight.dcp to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/b/0/b0e55f0311cf3e85/blk_mem_gen_weight_sim_netlist.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/b/0/b0e55f0311cf3e85/blk_mem_gen_weight_sim_netlist.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/b/0/b0e55f0311cf3e85/blk_mem_gen_weight_stub.v to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file d:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.cache/ip/2022.2/b/0/b0e55f0311cf3e85/blk_mem_gen_weight_stub.vhdl to D:/Vivado_project/hand_cnn/fpga_A35T/vivado/hand_CNN/hand_CNN.runs/blk_mem_gen_weight_synth_1/blk_mem_gen_weight_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP blk_mem_gen_weight, cache-ID = b0e55f0311cf3e85.
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 18 21:46:36 2025...

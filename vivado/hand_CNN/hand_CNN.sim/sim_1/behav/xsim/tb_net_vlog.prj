@@ -1,0 +1,33 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../hand_CNN.gen/sources_1/ip/clk_wiz_0" \
+"../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn2/sim/blk_mem_gen_cnn2.v" \
+"../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_cnn1/sim/blk_mem_gen_cnn1.v" \
+"../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_bias/sim/blk_mem_gen_bias.v" \
+"../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_weight/sim/blk_mem_gen_weight.v" \
+"../../../../hand_CNN.gen/sources_1/ip/blk_mem_gen_din/sim/blk_mem_gen_din.v" \
+"../../../../../../rtl/cnn_control.v" \
+"../../../../../../rtl/cnn_counter.v" \
+"../../../../../../rtl/dense_control.v" \
+"../../../../../../rtl/max.v" \
+"../../../../../../rtl/mult_add.v" \
+"../../../../../../rtl/mux21.v" \
+"../../../../../../rtl/net.v" \
+"../../../../../../rtl/net_control.v" \
+"../../../../../../rtl/pe_array.v" \
+"../../../../../../rtl/pe_v10.v" \
+"../../../../../../rtl/pooling.v" \
+"../../../../../../rtl/pooling_array.v" \
+"../../../../../../rtl/relu_array.v" \
+"../../../../../../rtl/sram_bias.v" \
+"../../../../../../rtl/sram_cnn1.v" \
+"../../../../../../rtl/sram_cnn2.v" \
+"../../../../../../rtl/sram_dense1.v" \
+"../../../../../../rtl/sram_din.v" \
+"../../../../../../rtl/sram_weight.v" \
+"../../../../../../bench/tb_net.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

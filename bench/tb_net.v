@@ -49,15 +49,15 @@ begin
     #((256+16)*PERIOD);
     #((40000)*PERIOD);
 
-    #(1*PERIOD);
-    en=1;
-    #(1*PERIOD);
-    en=0;
-    #(13*3*20*PERIOD);
-    #(64*3*20*PERIOD);
-    #(64*3*20*PERIOD);
-    #((256+16)*PERIOD);
-    #((40000)*PERIOD);
+    // #(1*PERIOD);
+    // en=1;
+    // #(1*PERIOD);
+    // en=0;
+    // #(13*3*20*PERIOD);
+    // #(64*3*20*PERIOD);
+    // #(64*3*20*PERIOD);
+    // #((256+16)*PERIOD);
+    // #((40000)*PERIOD);
     $finish;
 end
 
